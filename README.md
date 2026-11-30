@@ -4,7 +4,7 @@ This repository analyzes five years of the Stack Overflow Developer Survey to tr
 
 ![Stack Overflow Developer Trends](StackOverflowSurveyResults.png)
 
-📝 **Read the blog post:** [[link]([https://www.linkedin.com/?lipi=urn%3Ali%3Apage%3Ad_flagship3_publishing_post_new%3BFqGwsYdpSUK%2Fd%2B%2F4e80IDw%3D%3D](https://www.linkedin.com/pulse/from-code-judgment-how-tech-industry-evolved-20222026-melissa-slawsky-anwfe)](https://www.linkedin.com/pulse/from-code-judgment-how-tech-industry-evolved-20222026-melissa-slawsky-anwfe))]
+📝 **Read the blog post:** [[link](https://www.linkedin.com/pulse/from-code-judgment-how-tech-industry-evolved-20222026-melissa-slawsky-anwfe)]
 
 ## Project Motivation 🎯
 
