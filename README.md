@@ -126,10 +126,11 @@ This project follows the CRISP-DM process:
 
 ## Contact Information ✉️
 For inquiries about this analysis:
-- [LinkedIn Profile]
-- [Client Results]
-- [Tableau Portfolio]
-- [Email]
+
+- [LinkedIn Profile](https://www.linkedin.com/in/melissaslawsky/)
+- [Client Results](https://melissaslawsky.com/portfolio/)
+- [Tableau Portfolio](https://public.tableau.com/app/profile/melissa.slawsky1925/vizzes)
+- [Email](mailto:melissa@melissaslawsky.com)
 
 ## Acknowledgements & Disclaimer 📝
 This project was completed as part of the Udacity Data Science Nanodegree program. Data: Stack Overflow Developer Survey, Stack Exchange Inc., released under the Open Database License (ODbL).
