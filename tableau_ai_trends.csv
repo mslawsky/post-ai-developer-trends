@@ -1,0 +1,105 @@
+Year,Theme,Metric,Category,Value_Pct,Base_N,Population,Note
+2023,Adoption,Currently use AI tools,Use AI,44.4,87973,All respondents,Excludes 'plan to use'. 2026 wording: AI tools or agents in your role
+2024,Adoption,Currently use AI tools,Use AI,61.8,60907,All respondents,Excludes 'plan to use'. 2026 wording: AI tools or agents in your role
+2025,Adoption,Currently use AI tools,Use AI,78.5,33720,All respondents,Excludes 'plan to use'. 2026 wording: AI tools or agents in your role
+2026,Adoption,Currently use AI tools,Use AI,82.8,17464,All respondents,Excludes 'plan to use'. 2026 wording: AI tools or agents in your role
+2023,Sentiment,Favorable toward AI,Favorable,84.8,38946,AI users,
+2024,Sentiment,Favorable toward AI,Favorable,76.8,37536,AI users,
+2025,Sentiment,Favorable toward AI,Favorable,72.6,26230,AI users,
+2026,Sentiment,Favorable toward AI,Favorable,62.3,14332,AI users,
+2023,Trust,Trust in AI accuracy,Trust,48.2,38888,AI users,2023 uses AIBen column (schema label swap)
+2023,Trust,Trust in AI accuracy,Distrust,24.2,38888,AI users,
+2024,Trust,Trust in AI accuracy,Trust,43.0,37302,AI users,
+2024,Trust,Trust in AI accuracy,Distrust,30.4,37302,AI users,
+2025,Trust,Trust in AI accuracy,Trust,39.3,26126,AI users,
+2025,Trust,Trust in AI accuracy,Distrust,37.3,26126,AI users,
+2024,Capability,AI on complex tasks,Handles well,36.0,37021,AI users,
+2024,Capability,AI on complex tasks,Handles badly,43.2,37021,AI users,
+2025,Capability,AI on complex tasks,Handles well,36.2,26128,AI users,
+2025,Capability,AI on complex tasks,Handles badly,42.3,26128,AI users,
+2026,Capability,AI on complex tasks,Handles well,55.0,14247,AI users,
+2026,Capability,AI on complex tasks,Handles badly,23.9,14247,AI users,
+2024,Capability by org size,AI handles complex tasks well,"1,000 to 4,999 employees",33.6,2998,AI users,
+2024,Capability by org size,AI handles complex tasks well,"10,000 or more employees",32.9,3067,AI users,
+2024,Capability by org size,AI handles complex tasks well,100 to 499 employees,33.2,5206,AI users,
+2024,Capability by org size,AI handles complex tasks well,20 to 99 employees,34.1,6118,AI users,
+2024,Capability by org size,AI handles complex tasks well,"5,000 to 9,999 employees",32.5,1039,AI users,
+2024,Capability by org size,AI handles complex tasks well,500 to 999 employees,32.2,1856,AI users,
+2024,Capability by org size,AI handles complex tasks well,Just me (freelancer/sole proprietor),39.9,1839,AI users,
+2024,Capability by org size,AI handles complex tasks well,Less than 20 employees,35.5,5775,AI users,
+2025,Capability by org size,AI handles complex tasks well,"1,000 to 4,999 employees",32.5,2639,AI users,
+2025,Capability by org size,AI handles complex tasks well,"10,000 or more employees",34.5,3046,AI users,
+2025,Capability by org size,AI handles complex tasks well,100 to 499 employees,34.0,3888,AI users,
+2025,Capability by org size,AI handles complex tasks well,20 to 99 employees,36.6,4223,AI users,
+2025,Capability by org size,AI handles complex tasks well,"5,000 to 9,999 employees",33.8,1017,AI users,
+2025,Capability by org size,AI handles complex tasks well,500 to 999 employees,34.5,1448,AI users,
+2025,Capability by org size,AI handles complex tasks well,Just me (freelancer/sole proprietor),48.0,1016,AI users,
+2025,Capability by org size,AI handles complex tasks well,Less than 20 employees,37.6,3485,AI users,
+2026,Capability by org size,AI handles complex tasks well,"1,000 to 4,999 employees",53.3,1503,AI users,
+2026,Capability by org size,AI handles complex tasks well,"10,000 or more employees",53.6,1840,AI users,
+2026,Capability by org size,AI handles complex tasks well,100 to 499 employees,56.9,2111,AI users,
+2026,Capability by org size,AI handles complex tasks well,20 to 99 employees,56.7,2209,AI users,
+2026,Capability by org size,AI handles complex tasks well,"5,000 to 9,999 employees",53.1,633,AI users,
+2026,Capability by org size,AI handles complex tasks well,500 to 999 employees,54.9,761,AI users,
+2026,Capability by org size,AI handles complex tasks well,Just me (freelancer/sole proprietor),60.4,1115,AI users,
+2026,Capability by org size,AI handles complex tasks well,Less than 20 employees,59.5,2027,AI users,
+2023,Tasks using AI,Share of AI users using AI for task,Writing code,86.1,36137,AI users,
+2023,Tasks using AI,Share of AI users using AI for task,Debugging,51.0,36137,AI users,
+2023,Tasks using AI,Share of AI users using AI for task,Documentation,35.9,36137,AI users,
+2023,Tasks using AI,Share of AI users using AI for task,Learning a codebase,31.4,36137,AI users,
+2023,Tasks using AI,Share of AI users using AI for task,Testing,24.9,36137,AI users,
+2023,Tasks using AI,Share of AI users using AI for task,Reviewing code,10.5,36137,AI users,
+2023,Tasks using AI,Share of AI users using AI for task,Planning work,14.1,36137,AI users,
+2023,Tasks using AI,Share of AI users using AI for task,Deployment & operations,4.9,36137,AI users,
+2024,Tasks using AI,Share of AI users using AI for task,Writing code,84.1,35072,AI users,
+2024,Tasks using AI,Share of AI users using AI for task,Debugging,58.2,35072,AI users,
+2024,Tasks using AI,Share of AI users using AI for task,Documentation,41.2,35072,AI users,
+2024,Tasks using AI,Share of AI users using AI for task,Learning a codebase,31.7,35072,AI users,
+2024,Tasks using AI,Share of AI users using AI for task,Testing,27.9,35072,AI users,
+2024,Tasks using AI,Share of AI users using AI for task,Reviewing code,13.6,35072,AI users,
+2024,Tasks using AI,Share of AI users using AI for task,Planning work,12.5,35072,AI users,
+2024,Tasks using AI,Share of AI users using AI for task,Deployment & operations,4.6,35072,AI users,
+2025,Tasks using AI,Share of AI users using AI for task,Writing code,67.2,20931,AI users,2025 = partially + mostly AI; 2026 wording differs
+2025,Tasks using AI,Share of AI users using AI for task,Debugging,57.2,20931,AI users,2025 = partially + mostly AI; 2026 wording differs
+2025,Tasks using AI,Share of AI users using AI for task,Documentation,45.8,20931,AI users,2025 = partially + mostly AI; 2026 wording differs
+2025,Tasks using AI,Share of AI users using AI for task,Learning a codebase,42.9,20931,AI users,2025 = partially + mostly AI; 2026 wording differs
+2025,Tasks using AI,Share of AI users using AI for task,Testing,36.4,20931,AI users,2025 = partially + mostly AI; 2026 wording differs
+2025,Tasks using AI,Share of AI users using AI for task,Reviewing code,27.4,20931,AI users,2025 = partially + mostly AI; 2026 wording differs
+2025,Tasks using AI,Share of AI users using AI for task,Planning work,22.2,20931,AI users,2025 = partially + mostly AI; 2026 wording differs
+2025,Tasks using AI,Share of AI users using AI for task,Deployment & operations,13.2,20931,AI users,2025 = partially + mostly AI; 2026 wording differs
+2026,Tasks using AI,Share of AI users using AI for task,Writing code,75.2,11164,AI users,2025 = partially + mostly AI; 2026 wording differs
+2026,Tasks using AI,Share of AI users using AI for task,Debugging,68.6,11164,AI users,2025 = partially + mostly AI; 2026 wording differs
+2026,Tasks using AI,Share of AI users using AI for task,Documentation,54.0,11164,AI users,2025 = partially + mostly AI; 2026 wording differs
+2026,Tasks using AI,Share of AI users using AI for task,Learning a codebase,52.4,11164,AI users,2025 = partially + mostly AI; 2026 wording differs
+2026,Tasks using AI,Share of AI users using AI for task,Testing,61.9,11164,AI users,2025 = partially + mostly AI; 2026 wording differs
+2026,Tasks using AI,Share of AI users using AI for task,Reviewing code,42.5,11164,AI users,2025 = partially + mostly AI; 2026 wording differs
+2026,Tasks using AI,Share of AI users using AI for task,Planning work,28.5,11164,AI users,2025 = partially + mostly AI; 2026 wording differs
+2026,Tasks using AI,Share of AI users using AI for task,Deployment & operations,20.2,11164,AI users,2025 = partially + mostly AI; 2026 wording differs
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)","Analyzing data, reports, or business metrics",40.1,3440,Respondents who do the task,
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)","Answering questions from teammates, customers, users, or stakeholders",25.0,9704,Respondents who do the task,
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)","Changing production code, systems, or infrastructure",27.2,7856,Respondents who do the task,
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)",Coordinating work across teams or functions,11.5,4981,Respondents who do the task,
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)",Debugging or troubleshooting,64.5,12235,Respondents who do the task,
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)",Deploying or releasing software,13.6,7981,Respondents who do the task,
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)","Finding or fixing security, privacy, or compliance issues",34.6,4889,Respondents who do the task,
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)","Investigating an incident, outage, or production issue",37.6,7406,Respondents who do the task,
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)","Maintaining dependencies, packages, or development environments",28.7,6182,Respondents who do the task,
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)",Making technical design or architecture decisions,30.6,9792,Respondents who do the task,
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)","Monitoring systems, logs, metrics, or alerts",20.8,6930,Respondents who do the task,
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)","Onboarding to a new project, tool, system, or codebase",36.3,3337,Respondents who do the task,
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)","Planning, scoping, or estimating work",30.5,8868,Respondents who do the task,
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)","Reviewing code, pull requests, or technical changes",52.2,10192,Respondents who do the task,
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)",Writing or maintaining tests,67.5,7818,Respondents who do the task,
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)",Writing or updating documentation,56.6,8632,Respondents who do the task,
+2026,Delegation,"Of those who do the task, share who delegated it to AI (last 30 days)","Writing, editing, or generating code",74.6,12850,Respondents who do the task,
+2022,Knowledge system,Stack Overflow visits,Daily or more,53.1,70961,All respondents,Survey is promoted on Stack Overflow; sample leans toward its users
+2022,Knowledge system,Stack Overflow visits,Monthly or less,3.3,70961,All respondents,
+2023,Knowledge system,Stack Overflow visits,Daily or more,39.1,87140,All respondents,Survey is promoted on Stack Overflow; sample leans toward its users
+2023,Knowledge system,Stack Overflow visits,Monthly or less,5.4,87140,All respondents,
+2024,Knowledge system,Stack Overflow visits,Daily or more,37.3,59536,All respondents,Survey is promoted on Stack Overflow; sample leans toward its users
+2024,Knowledge system,Stack Overflow visits,Monthly or less,6.3,59536,All respondents,
+2025,Knowledge system,Stack Overflow visits,Daily or more,24.8,32710,All respondents,Survey is promoted on Stack Overflow; sample leans toward its users
+2025,Knowledge system,Stack Overflow visits,Monthly or less,17.7,32710,All respondents,2025 added two low-frequency options
+2022,Knowledge system,Time spent searching for answers,30+ minutes a day,62.3,36198,Respondents answering,
+2023,Knowledge system,Time spent searching for answers,30+ minutes a day,63.2,42778,Respondents answering,
+2024,Knowledge system,Time spent searching for answers,30+ minutes a day,63.7,28911,Respondents answering,
