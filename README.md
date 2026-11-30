@@ -18,7 +18,7 @@ Analyses built on a single survey year capture a moment, not a trajectory. The d
 
 | Survey Year | Respondents | Notes |
 |---|---|---|
-| 2022 | 70,961–73,268 | Pre-ChatGPT baseline; no AI section |
+| 2022 | 73,268 | Pre-ChatGPT baseline; no AI section |
 | 2023 | 89,184 | First year with an AI section |
 | 2024 | 65,437 | First year asking about AI on complex tasks |
 | 2025 | 49,191 | Expanded AI and agent questions |
@@ -32,25 +32,39 @@ Analyses built on a single survey year capture a moment, not a trajectory. The d
 
 ### AI Went from Experiment to Infrastructure ⚙️
 - Current AI use rose from **44% (2023) to 83% (2026)**.
-- Favorability among AI users fell every year, from **85% to 62%**.
+- Favorability among AI users fell every year, from **85% to 62%** (shown in the chart above).
 
 ### The Work Moved Beyond Code 🔄
 - Among AI users, AI use for **testing rose from 25% to 62%**, **code review from 11% to 43%**, and **deployment and operations from 5% to 20%** (2023–2026).
 - Writing code was the only task where AI use declined (86% to 75%), though it remains the most common use.
+
+![Tasks Using AI](4_tasks_highlight_table.png)
+
 - In 2026, developers delegated **writing code (75%)**, **tests (68%)** and **debugging (65%)** to AI most often, and **coordinating across teams (12%)** and **deploying software (14%)** least often.
+
+![What Developers Delegate](5_delegation_2026.png)
 
 ### Capability Rose While Trust Became Conditional 🤝
 - The share of AI users saying AI handles complex tasks well held at **36%** in 2024 and 2025, then rose to **55%** in 2026.
+
+![AI on Complex Tasks](3_capability_jump.png)
+
 - Trust in AI accuracy fell from **48% to 39%** (2023–2025), while distrust rose from **24% to 37%**.
 - In 2026, the most common trust response was *"I trust it when I can easily verify the output."*
+
+![Trust vs. Distrust](2_trust_erodes.png)
 
 ### Information Sourcing Shifted 📚
 - Daily Stack Overflow use fell from **53% (2022) to 25% (2025)**.
 - The share spending 30+ minutes a day searching for answers stayed flat at about **63%** (2022–2024).
 
+![Information Sourcing](6_knowledge_system.png)
+
 ### The Developer Community Grew Older and More Experienced 👥
 - Respondents aged 18–24 fell from **24% to 16%**; those 45 and older rose from **11% to 22%** (2022–2026).
 - Median professional experience rose from **8 to 12 years**.
+
+![Workforce Composition](7_workforce_age.png)
 
 ## Methodology 🔬
 
@@ -73,18 +87,6 @@ Recalculated figures were checked against Stack Overflow's published results and
 - The survey is promoted on Stack Overflow, so its sample leans toward site users.
 - Response counts declined from 2023 to 2026, and question wording changed between years; changes are noted on each chart.
 
-## Visualizations 📈
-
-| Chart | Question |
-|---|---|
-| ![](1_adoption_vs_enthusiasm.png) | Adoption vs. enthusiasm |
-| ![](2_trust_erodes.png) | Trust vs. distrust |
-| ![](3_capability_jump.png) | AI on complex tasks |
-| ![](4_tasks_highlight_table.png) | Tasks using AI |
-| ![](5_delegation_2026.png) | What developers delegate |
-| ![](6_knowledge_system.png) | Information sourcing |
-| ![](7_workforce_age.png) | Workforce composition |
-
 ## Libraries Used 🧰
 - Python 3
 - pandas
@@ -105,7 +107,7 @@ Recalculated figures were checked against Stack Overflow's published results and
 - Raw survey files are not included because of their size; download them from the [Stack Overflow Developer Survey](https://survey.stackoverflow.co/) site.
 
 **Visualizations**
-- `charts/`: PNG versions of all charts
+- Chart Files (PNG): `1_adoption_vs_enthusiasm.png` through `7_workforce_age.png`
 
 ## Project Lifecycle 🧠
 
