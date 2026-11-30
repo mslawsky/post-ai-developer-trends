@@ -2,7 +2,7 @@
 
 This repository analyzes five years of the Stack Overflow Developer Survey to trace how the software industry evolved as AI moved from experiment to infrastructure. Rather than focusing on a single year, the project compares 2022 through 2026 to show how work gets done, where knowledge comes from, and who the workforce is, and what those shifts mean for organizations.
 
-![Adoption vs. Enthusiasm](1_adoption_vs_enthusiasm.png)
+![Stack Overflow Developer Trends](StackOverflowSurveyResults.png)
 
 📝 **Read the blog post:** [link]
 
